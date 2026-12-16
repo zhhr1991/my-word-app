@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "My Words",
+    "slug": "my-words",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "mywords",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.mywords.vocabulary",
+      "versionCode": 1,
+      "permissions": [],
+      "adaptiveIcon": {
+        "backgroundColor": "#FAF8F3"
+      }
+    },
+    "plugins": [
+      "expo-sqlite",
+      "./plugins/with-text-capture"
+    ]
+  }
+}
